@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.396.0
+
+No plugin changes; republished for Atmina v0.396.0.
+
 ## v0.395.0
 
 No plugin changes; republished for Atmina v0.395.0.
